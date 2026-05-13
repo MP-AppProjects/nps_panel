@@ -1,0 +1,129 @@
+bank,epizod,wplyw_bezposredni,wplyw_posredni,wplyw_laczny,incydencja,srednia_ocena,potencjal_poprawy,rank
+Alior,Rozwiazywanie problemow,0.374,0.157,0.531,0.249,4.6,1.64,1
+Alior,Retencja / oferta zatrzymania,0.33,0.117,0.448,0.146,4.6,1.439,2
+Alior,Aplikacja mobilna (UX),0.256,0.095,0.351,0.522,6.7,0.578,3
+Alior,Obsługa czatu,0.24,0.096,0.336,0.168,5.6,0.825,4
+Alior,Limity transakcyjne,0.241,0.053,0.293,0.219,5.3,0.882,5
+Alior,Infolinia (CC),0.208,0.075,0.283,0.309,5.8,0.663,6
+Alior,Oddzial / placowka,0.192,0.073,0.266,0.291,6.5,0.488,7
+Alior,Lokaty / oszczednosci,0.171,0.036,0.207,0.31,5.9,0.534,8
+Alior,Onboarding / otwarcie konta,0.127,0.052,0.179,0.093,6.5,0.323,9
+Alior,Kredyt / pozyczka,0.147,0.032,0.179,0.369,7.3,0.25,9
+Alior,Powiadomienia / alerty,0.118,0.044,0.162,0.374,6.0,0.353,11
+Alior,Przelewy krajowe,0.117,0.041,0.158,0.588,7.4,0.188,12
+Alior,Karta debetowa,0.116,0.035,0.152,0.568,7.0,0.232,13
+Alior,Logowanie / autoryzacja,0.121,0.029,0.151,0.633,7.1,0.235,14
+Alior,Serwis www,0.112,0.028,0.14,0.44,6.4,0.294,15
+Alior,Przelewy zagraniczne,0.051,0.017,0.068,0.144,5.7,0.167,16
+ING,Aplikacja mobilna (UX),0.311,0.13,0.442,0.735,8.3,0.219,1
+ING,Rozwiazywanie problemow,0.309,0.125,0.434,0.208,6.5,0.759,2
+ING,Obsługa czatu,0.33,0.081,0.411,0.337,7.4,0.526,3
+ING,Retencja / oferta zatrzymania,0.31,0.09,0.4,0.036,6.6,0.741,4
+ING,Kredyt / pozyczka,0.265,0.098,0.363,0.225,7.0,0.526,5
+ING,Limity transakcyjne,0.26,0.101,0.361,0.149,6.8,0.579,6
+ING,Serwis www,0.233,0.091,0.324,0.49,8.1,0.206,7
+ING,Infolinia (CC),0.248,0.073,0.32,0.274,6.9,0.528,8
+ING,Lokaty / oszczednosci,0.21,0.09,0.3,0.345,6.9,0.433,9
+ING,Onboarding / otwarcie konta,0.176,0.04,0.216,0.083,7.9,0.187,10
+ING,Logowanie / autoryzacja,0.163,0.045,0.208,0.66,8.2,0.137,11
+ING,Oddzial / placowka,0.162,0.037,0.199,0.111,7.1,0.307,12
+ING,Przelewy krajowe,0.12,0.049,0.17,0.636,8.6,0.052,13
+ING,Powiadomienia / alerty,0.124,0.041,0.165,0.523,7.4,0.195,14
+ING,Przelewy zagraniczne,0.114,0.027,0.141,0.19,7.4,0.183,15
+ING,Karta debetowa,0.099,0.033,0.132,0.571,7.9,0.106,16
+Millennium,Rozwiazywanie problemow,0.354,0.152,0.506,0.196,5.5,1.244,1
+Millennium,Retencja / oferta zatrzymania,0.344,0.134,0.479,0.045,5.8,1.108,2
+Millennium,Aplikacja mobilna (UX),0.371,0.095,0.466,0.779,7.9,0.393,3
+Millennium,Limity transakcyjne,0.288,0.127,0.415,0.142,5.8,0.927,4
+Millennium,Obsługa czatu,0.286,0.109,0.395,0.313,6.9,0.611,5
+Millennium,Kredyt / pozyczka,0.219,0.087,0.306,0.286,6.8,0.488,6
+Millennium,Lokaty / oszczednosci,0.217,0.05,0.267,0.338,6.5,0.54,7
+Millennium,Infolinia (CC),0.182,0.077,0.259,0.282,7.0,0.372,8
+Millennium,Przelewy krajowe,0.164,0.07,0.234,0.65,7.9,0.18,9
+Millennium,Onboarding / otwarcie konta,0.183,0.042,0.225,0.137,7.3,0.317,10
+Millennium,Serwis www,0.173,0.042,0.215,0.461,7.8,0.2,11
+Millennium,Karta debetowa,0.146,0.048,0.194,0.586,7.9,0.162,12
+Millennium,Przelewy zagraniczne,0.14,0.045,0.185,0.192,6.7,0.317,13
+Millennium,Logowanie / autoryzacja,0.113,0.039,0.151,0.726,7.9,0.123,14
+Millennium,Powiadomienia / alerty,0.116,0.025,0.142,0.539,7.9,0.131,15
+Millennium,Oddzial / placowka,0.101,0.037,0.138,0.094,6.6,0.238,16
+PKO BP,Rozwiazywanie problemow,0.349,0.074,0.423,0.237,5.3,1.276,1
+PKO BP,Retencja / oferta zatrzymania,0.314,0.109,0.423,0.111,5.0,1.245,1
+PKO BP,Oddzial / placowka,0.287,0.092,0.378,0.368,7.6,0.401,3
+PKO BP,Aplikacja mobilna (UX),0.273,0.077,0.351,0.503,5.8,0.874,4
+PKO BP,Infolinia (CC),0.197,0.079,0.276,0.379,5.8,0.629,5
+PKO BP,Limity transakcyjne,0.196,0.078,0.274,0.26,6.0,0.578,6
+PKO BP,Kredyt / pozyczka,0.215,0.053,0.268,0.299,6.5,0.532,7
+PKO BP,Obsługa czatu,0.204,0.063,0.267,0.181,5.1,0.793,8
+PKO BP,Onboarding / otwarcie konta,0.197,0.068,0.265,0.028,6.7,0.448,9
+PKO BP,Przelewy krajowe,0.179,0.076,0.255,0.648,7.7,0.229,10
+PKO BP,Lokaty / oszczednosci,0.159,0.064,0.223,0.364,6.8,0.357,11
+PKO BP,Serwis www,0.174,0.044,0.218,0.339,6.0,0.529,12
+PKO BP,Logowanie / autoryzacja,0.136,0.042,0.178,0.604,6.5,0.334,13
+PKO BP,Karta debetowa,0.091,0.04,0.131,0.544,7.3,0.154,14
+PKO BP,Powiadomienia / alerty,0.094,0.025,0.119,0.395,6.0,0.281,15
+PKO BP,Przelewy zagraniczne,0.06,0.025,0.086,0.153,5.8,0.191,16
+Pekao SA,Rozwiazywanie problemow,0.382,0.112,0.494,0.271,5.5,1.318,1
+Pekao SA,Retencja / oferta zatrzymania,0.306,0.119,0.425,0.104,5.2,1.164,2
+Pekao SA,Oddzial / placowka,0.29,0.116,0.406,0.418,7.3,0.487,3
+Pekao SA,Aplikacja mobilna (UX),0.301,0.075,0.376,0.443,5.5,1.05,4
+Pekao SA,Infolinia (CC),0.237,0.095,0.331,0.331,4.9,0.979,5
+Pekao SA,Onboarding / otwarcie konta,0.179,0.05,0.229,0.089,6.2,0.509,6
+Pekao SA,Obsługa czatu,0.166,0.059,0.226,0.175,4.9,0.682,7
+Pekao SA,Limity transakcyjne,0.171,0.05,0.221,0.186,6.0,0.509,8
+Pekao SA,Przelewy krajowe,0.17,0.036,0.206,0.563,7.8,0.211,9
+Pekao SA,Kredyt / pozyczka,0.164,0.042,0.206,0.291,6.1,0.476,9
+Pekao SA,Serwis www,0.13,0.029,0.159,0.345,5.5,0.453,11
+Pekao SA,Logowanie / autoryzacja,0.116,0.042,0.158,0.605,7.1,0.222,12
+Pekao SA,Karta debetowa,0.107,0.045,0.152,0.49,6.7,0.242,13
+Pekao SA,Lokaty / oszczednosci,0.112,0.03,0.142,0.427,6.5,0.283,14
+Pekao SA,Przelewy zagraniczne,0.097,0.021,0.118,0.156,6.2,0.269,15
+Pekao SA,Powiadomienia / alerty,0.036,0.009,0.045,0.359,5.2,0.136,16
+Revolut,Aplikacja mobilna (UX),0.428,0.117,0.544,0.876,9.3,0.0,1
+Revolut,Przelewy zagraniczne,0.362,0.143,0.505,0.549,8.8,0.078,2
+Revolut,Obsługa czatu,0.328,0.136,0.465,0.366,7.8,0.4,3
+Revolut,Rozwiazywanie problemow,0.298,0.117,0.416,0.231,6.2,0.843,4
+Revolut,Onboarding / otwarcie konta,0.284,0.086,0.37,0.192,8.9,0.019,5
+Revolut,Retencja / oferta zatrzymania,0.272,0.098,0.37,0.074,6.4,0.698,5
+Revolut,Limity transakcyjne,0.273,0.092,0.365,0.292,7.4,0.449,7
+Revolut,Lokaty / oszczednosci,0.235,0.075,0.31,0.325,7.5,0.35,8
+Revolut,Karta debetowa,0.199,0.064,0.264,0.725,8.8,0.037,9
+Revolut,Powiadomienia / alerty,0.19,0.059,0.249,0.771,9.2,0.0,10
+Revolut,Logowanie / autoryzacja,0.192,0.057,0.248,0.845,9.4,0.0,11
+Revolut,Przelewy krajowe,0.178,0.051,0.229,0.717,9.0,0.0,12
+Revolut,Kredyt / pozyczka,0.159,0.04,0.199,0.103,6.2,0.446,13
+Revolut,Serwis www,0.105,0.033,0.138,0.233,7.2,0.188,14
+Revolut,Infolinia (CC),0.07,0.026,0.095,0.017,4.8,0.294,15
+Revolut,Oddzial / placowka,0.01,0.004,0.014,0.066,1.9,0.071,16
+Santander,Rozwiazywanie problemow,0.37,0.141,0.511,0.252,5.4,1.334,1
+Santander,Retencja / oferta zatrzymania,0.376,0.089,0.465,0.103,4.5,1.682,2
+Santander,Limity transakcyjne,0.279,0.115,0.393,0.203,5.6,0.945,3
+Santander,Aplikacja mobilna (UX),0.305,0.076,0.381,0.618,7.0,0.602,4
+Santander,Obsługa czatu,0.25,0.095,0.345,0.24,7.0,0.496,5
+Santander,Kredyt / pozyczka,0.263,0.065,0.328,0.323,6.6,0.641,6
+Santander,Oddzial / placowka,0.22,0.079,0.299,0.326,7.0,0.432,7
+Santander,Infolinia (CC),0.211,0.062,0.272,0.323,6.1,0.608,8
+Santander,Serwis www,0.175,0.074,0.249,0.415,7.2,0.322,9
+Santander,Lokaty / oszczednosci,0.176,0.055,0.231,0.302,6.5,0.448,10
+Santander,Przelewy krajowe,0.161,0.066,0.227,0.606,7.5,0.244,11
+Santander,Onboarding / otwarcie konta,0.157,0.061,0.218,0.062,7.3,0.26,12
+Santander,Przelewy zagraniczne,0.126,0.053,0.179,0.213,6.4,0.326,13
+Santander,Logowanie / autoryzacja,0.131,0.029,0.16,0.618,7.5,0.195,14
+Santander,Karta debetowa,0.114,0.047,0.16,0.597,7.9,0.126,14
+Santander,Powiadomienia / alerty,0.119,0.035,0.154,0.476,6.7,0.275,16
+mBank,Aplikacja mobilna (UX),0.383,0.164,0.548,0.744,7.5,0.557,1
+mBank,Retencja / oferta zatrzymania,0.386,0.092,0.478,0.086,5.4,1.406,2
+mBank,Limity transakcyjne,0.302,0.106,0.408,0.181,6.5,0.756,3
+mBank,Rozwiazywanie problemow,0.326,0.077,0.403,0.182,6.0,0.987,4
+mBank,Obsługa czatu,0.253,0.113,0.366,0.366,6.4,0.651,5
+mBank,Kredyt / pozyczka,0.238,0.098,0.336,0.283,6.8,0.519,6
+mBank,Onboarding / otwarcie konta,0.22,0.056,0.276,0.129,7.7,0.282,7
+mBank,Serwis www,0.199,0.052,0.251,0.483,7.1,0.37,8
+mBank,Lokaty / oszczednosci,0.182,0.061,0.242,0.361,5.8,0.574,9
+mBank,Przelewy krajowe,0.17,0.046,0.216,0.661,8.6,0.06,10
+mBank,Powiadomienia / alerty,0.154,0.053,0.207,0.548,7.6,0.215,11
+mBank,Logowanie / autoryzacja,0.141,0.057,0.198,0.69,8.2,0.11,12
+mBank,Infolinia (CC),0.163,0.034,0.198,0.243,5.8,0.519,12
+mBank,Karta debetowa,0.144,0.034,0.178,0.599,8.3,0.106,14
+mBank,Przelewy zagraniczne,0.122,0.041,0.163,0.192,7.1,0.233,15
+mBank,Oddzial / placowka,0.103,0.026,0.129,0.071,6.3,0.282,16
